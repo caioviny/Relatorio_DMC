@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>DMAReportGeneratorDialogBase</class>
+ <widget class="QDialog" name="DMAReportGeneratorDialogBase">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>200</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Relatório DMA</string>
+  </property>
+
+  <!-- QComboBox para selecionar o DMA -->
+  <widget class="QComboBox" name="dmaComboBox">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>30</y>
+     <width>341</width>
+     <height>30</height>
+    </rect>
+   </property>
+  </widget>
+
+  <!-- Botões de OK e Cancelar -->
+  <widget class="QDialogButtonBox" name="button_box">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>140</y>
+     <width>341</width>
+     <height>32</height>
+    </rect>
+   </property>
+   <property name="orientation">
+    <enum>Qt::Horizontal</enum>
+   </property>
+   <property name="standardButtons">
+    <set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set>
+   </property>
+  </widget>
+ </widget>
+
+ <resources/>
+ <connections>
+  <connection>
+   <sender>button_box</sender>
+   <signal>accepted()</signal>
+   <receiver>DMAReportGeneratorDialogBase</receiver>
+   <slot>accept()</slot>
+  </connection>
+  <connection>
+   <sender>button_box</sender>
+   <signal>rejected()</signal>
+   <receiver>DMAReportGeneratorDialogBase</receiver>
+   <slot>reject()</slot>
+  </connection>
+  <connection>
+   <sender>dmaComboBox</sender>
+   <signal>currentIndexChanged(int)</signal>
+   <receiver>DMAReportGeneratorDialogBase</receiver>
+   <slot>on_dma_selected(int)</slot>
+  </connection>
+ </connections>
+</ui>

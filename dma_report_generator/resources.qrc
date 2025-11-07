@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/plugins/dma_report_generator" >
+        <file>icon.png</file>
+    </qresource>
+</RCC>
